@@ -1,0 +1,6 @@
+{
+  "name": "Water Ox Racing (Rơmo Lăt Đak Pơlong) - Fun Math",
+  "description": "An educational math game based on the traditional Bahnar folk game for primary school students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
